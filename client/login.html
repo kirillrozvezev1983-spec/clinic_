@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <div id="msg" class="msg"></div>
+    <div class="narrow">
+      <div class="card">
+        <div class="tabs">
+          <button id="t-login" class="active">Вход</button>
+          <button id="t-reg" class="ghost">Регистрация</button>
+        </div>
+
+        <form id="login-form">
+          <label>Логин</label>
+          <input name="username" required>
+
+          <label>Пароль</label>
+          <input name="password" type="password" required>
+
+          <button>Войти</button>
+        </form>
+
+        <form id="reg-form" style="display: none">
+          <label>Логин</label>
+          <input name="username" required>
+
+          <label>Имя</label>
+          <input name="first_name">
+
+          <label>Фамилия</label>
+          <input name="last_name">
+
+          <label>Email</label>
+          <input name="email" type="email">
+
+          <label>Пароль (минимум 6 символов)</label>
+          <input name="password" type="password" minlength="6" required>
+
+          <button>Зарегистрироваться</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p class="muted">© 2026 Клиника «Здоровье»</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>renderNav('login.html');</script>
+  <script src="js/login.js"></script>
+</body>
+</html>

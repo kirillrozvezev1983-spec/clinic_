@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f1"/><stop offset="1" stop-color="#dbe6e2"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect x="80" y="90" width="150" height="170" rx="6" fill="#f6fafa" stroke="#aebfb9" stroke-width="6"/>
+  <rect x="88" y="98" width="134" height="154" fill="#cfe3ea"/>
+  <rect x="153.0" y="98" width="4" height="154" fill="#aebfb9"/>
+  <rect x="88" y="173.0" width="134" height="4" fill="#aebfb9"/>
+  <rect x="570" y="90" width="150" height="170" rx="6" fill="#f6fafa" stroke="#aebfb9" stroke-width="6"/>
+  <rect x="578" y="98" width="134" height="154" fill="#cfe3ea"/>
+  <rect x="643.0" y="98" width="4" height="154" fill="#aebfb9"/>
+  <rect x="578" y="173.0" width="134" height="4" fill="#aebfb9"/>
+  <rect x="270" y="60" width="260" height="56" rx="10" fill="#fff" stroke="#b5c5bf" stroke-width="3"/>
+  <text x="400" y="96" text-anchor="middle" font-family="Arial" font-size="26" fill="#4a6762" font-weight="bold">РЕГИСТРАТУРА</text>
+  <rect y="380" width="800" height="120" fill="#c9d6d1"/>
+  <rect y="380" width="800" height="6" fill="#b5c5bf"/>
+  <rect x="366" y="245" width="68" height="120" rx="26" fill="#9db8b0" stroke="#c4d1cc" stroke-width="2"/>
+  <circle cx="400" cy="215" r="28" fill="#e8c4a0"/>
+  <path d="M372 211 a28 28 0 0 1 56 0 q-28 -14 -56 0z" fill="#4a3b35"/>
+  <rect x="230" y="300" width="340" height="150" rx="10" fill="#f8fbfa" stroke="#b5c5bf" stroke-width="3"/>
+  <rect x="220" y="290" width="360" height="22" rx="8" fill="#5f7f78"/>
+  <rect x="340" y="262" width="90" height="48" rx="4" fill="#33403d"/><rect x="348" y="268" width="74" height="36" fill="#9fc7d6"/>
+  <rect x="98" y="360" width="44" height="50" rx="6" fill="#a98f78"/>
+  <ellipse cx="102" cy="330" rx="14" ry="38" fill="#6f9a86" transform="rotate(-25 102 330)"/>
+  <ellipse cx="138" cy="330" rx="14" ry="38" fill="#7fa893" transform="rotate(25 138 330)"/>
+  <ellipse cx="120" cy="318" rx="14" ry="46" fill="#5f8a76"/>
+  <rect x="678" y="360" width="44" height="50" rx="6" fill="#a98f78"/>
+  <ellipse cx="682" cy="330" rx="14" ry="38" fill="#6f9a86" transform="rotate(-25 682 330)"/>
+  <ellipse cx="718" cy="330" rx="14" ry="38" fill="#7fa893" transform="rotate(25 718 330)"/>
+  <ellipse cx="700" cy="318" rx="14" ry="46" fill="#5f8a76"/>
+  <rect x="400.0" y="160.0" width="0.0" height="0" rx="3" fill="#fff"/>
+  <rect x="400.0" y="160.0" width="0" height="0.0" rx="3" fill="#fff"/>
+</svg>

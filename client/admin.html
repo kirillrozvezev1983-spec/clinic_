@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <div id="msg" class="msg"></div>
+    <h1>Админ-панель</h1>
+
+    <div class="tabs" id="tabs">
+      <button data-t="patients">Пациенты</button>
+      <button data-t="doctors">Врачи</button>
+      <button data-t="appointments">Все записи</button>
+      <button data-t="announcements">Объявления</button>
+      <button data-t="gallery">Альбом</button>
+    </div>
+
+    <div id="content"></div>
+    <div id="pager"></div>
+  </main>
+
+  <footer>
+    <p class="muted">© 2026 Клиника «Здоровье»</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>renderNav('admin.html');</script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

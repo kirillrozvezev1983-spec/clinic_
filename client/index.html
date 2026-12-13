@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Клиника — главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <div id="msg" class="msg"></div>
+    <h1>Добро пожаловать в клинику «Здоровье»</h1>
+
+    <h2>События</h2>
+    <div id="events"></div>
+
+    <h2>Акции</h2>
+    <div id="promos"></div>
+
+    <h2>Альбом клиники</h2>
+    <div id="gallery" class="grid"></div>
+  </main>
+
+  <footer>
+    <p class="muted">© 2026 Клиника «Здоровье»</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>renderNav('index.html');</script>
+  <script src="js/index.js"></script>
+</body>
+</html>

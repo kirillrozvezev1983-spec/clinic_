@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <div id="msg" class="msg"></div>
+    <h1>Личный кабинет</h1>
+    <div class="card" id="profile"></div>
+
+    <h2>Записаться на приём</h2>
+    <form class="card" id="book-form">
+      <div class="row">
+        <div>
+          <label>Врач</label>
+          <select id="doctor" required></select>
+        </div>
+        <div>
+          <label>Дата</label>
+          <input type="date" id="date" required>
+        </div>
+        <div>
+          <label>Время</label>
+          <select id="hour" required>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="13:00">13:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+          </select>
+        </div>
+      </div>
+
+      <label>Причина посещения</label>
+      <textarea id="reason" rows="2" required></textarea>
+
+      <button>Записаться</button>
+    </form>
+
+    <h2>История посещений</h2>
+    <div id="history"></div>
+    <div id="pager"></div>
+  </main>
+
+  <footer>
+    <p class="muted">© 2026 Клиника «Здоровье»</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>renderNav('cabinet.html');</script>
+  <script src="js/cabinet.js"></script>
+</body>
+</html>
